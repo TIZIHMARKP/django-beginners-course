@@ -12,14 +12,16 @@
 #     return render(request, 'index.html', {'name': name})
 
 
+# ==============  BASIC WORD COUNTER PROJECT ========
 from django.shortcuts import render
-from django.http import HttpResponse
 
 # Create your views here.
 def index(request):
-    context = {
-        'name': 'Tizih Marko',
-        'age': 120,
-        'nationality': 'British'
-    }
-    return render(request, 'index.html', context)
+     
+    return render(request, 'index.html')
+
+def counter(request):
+    text = request.GET['text']
+    numOfWords = len(text.split())
+    return render(request, 'counter.html', {'amount': numOfWords})
+

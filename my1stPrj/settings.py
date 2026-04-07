@@ -54,7 +54,7 @@ ROOT_URLCONF = 'my1stPrj.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR, 'templates'],  # Must match the name of the folder
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

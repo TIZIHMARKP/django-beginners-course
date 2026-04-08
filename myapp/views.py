@@ -14,11 +14,17 @@
 
 # ==============  BASIC WORD COUNTER PROJECT ========
 from django.shortcuts import render
+from .models import Feature
 
 # Create your views here.
 def index(request):
+    feature1 = Feature()
+    feature1.id = 0
+    feature1.name = 'Royal Digital'
+    feature1.details = 'Royal Digital: Majestic snow-capped mountains reaching towards the endless sky, showcasing natures raw beauty and power '
+
      
-    return render(request, 'index.html')
+    return render(request, 'index.html', {'feature': feature1})
 
 def counter(request):
     text = request.POST['text']

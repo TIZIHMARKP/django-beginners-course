@@ -72,7 +72,9 @@ def logout(request):
 
 
 def counter(request):
-    text = request.POST['text']
-    numOfWords = len(text.split())
-    return render(request, 'counter.html', {'amount': numOfWords})
+    posts = [1, 2, 3, 4, 5, 'tim', 'tom', 'tizih']
+    return render(request, 'counter.html', {'posts': posts})
+
+def post(request, pk):
+    return render(request, 'post.html', {'pk': pk})
 

@@ -64,7 +64,10 @@ def login(request):
     else: 
         return render(request, 'login.html')
 
-
+# Logout 
+def logout(request):
+    auth.logout(request)
+    return redirect('/')
 
 
 

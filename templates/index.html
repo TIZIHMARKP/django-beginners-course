@@ -57,9 +57,15 @@ https://templatemo.com/tm-598-sleeky-pro
             <!-- You can edit slider images in JS file -->
             <!-- Edit templatemo-sleeky-scripts.js for image path / image filenames -->
             <div class="text-overlay" id="textOverlay">
-                <h2 class="slide-title" id="slideTitle">{{feature.name}}</h2>
-                <p class="slide-description" id="slideDescription">{{feature.details}}</p>
+                {% if user.is_authenticated %}
+                <h2 class="slide-title" id="slideTitle">Welcome {{user.username}}</h2>
+                {% else %}
+                <h2 class="slide-title" id="slideTitle">One page Website template</h2>
+                {% endif %}
+                <p class="slide-description" id="slideDescription">Lorem Ipsum is a dumy text template</p>
             </div>
+
+            <!-- 05:29 -->
             
             <button class="nav-arrow prev" id="prevArrow" aria-label="Previous"></button>
             <button class="nav-arrow next" id="nextArrow" aria-label="Next"></button>
@@ -80,8 +86,8 @@ https://templatemo.com/tm-598-sleeky-pro
     <section id="services" class="section services">
         <div class="section-container">
             <div class="section-header">
-                <h2 class="section-title">{{feature.name}}</h2>
-                <p class="section-subtitle">{{feature.details}}</p>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Advanced photography solutions powered by cutting-edge technology and unmatched expertise in extreme environments.</p>
             </div>
             
             <div class="services-container">

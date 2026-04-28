@@ -5,4 +5,3 @@ from .models import Feature
 admin.site.register(Feature)
 
 
-# continue at 05:39
